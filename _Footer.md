@@ -1,1 +1,1 @@
-### https://github.com/GIMICI/---GMC-Contract
+# https://github.com/GIMICI/---GBS-Contract.wiki.git
